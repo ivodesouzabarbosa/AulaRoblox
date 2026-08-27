@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class ControlInimigo : MonoBehaviour
@@ -33,4 +34,6 @@ public class ControlInimigo : MonoBehaviour
         materiais[0] = _materialCor[1];
         _meshInimigo.materials = materiais;
     }
-}
+
+    
+    }

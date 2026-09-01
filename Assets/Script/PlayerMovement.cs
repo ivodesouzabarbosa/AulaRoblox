@@ -27,9 +27,12 @@ public class PlayerMovement : MonoBehaviour
 
     private bool _checkAtaque;
 
+    GameControl _gameControl;
 
     void Start()
     {
+        _gameControl= Camera.main.GetComponent<GameControl>();
+        _gameControl._players.Add(transform);
         controller = GetComponent<CharacterController>();
         _animator = GetComponentInChildren<Animator>();
 
